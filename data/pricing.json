@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-04",
   "models": [
     {
       "provider": "deepseek",
@@ -1220,6 +1220,36 @@
       "provider": "openrouter",
       "name": "Z.ai: GLM 5.3 Flash (tee)",
       "model_id": "z-ai/glm-5.3-flash:tee",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "MiniMax: MiniMax M4",
+      "model_id": "minimax/minimax-m4",
+      "context_window": 1000000,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "model_id": "~deepseek/deepseek-flash-latest:tee",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "model_id": "~z-ai/glm-flash-latest:tee",
       "context_window": 1048576,
       "input_cny_per_million": null,
       "output_cny_per_million": null,
