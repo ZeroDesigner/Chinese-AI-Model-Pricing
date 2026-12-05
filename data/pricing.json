@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-04",
+  "last_checked": "2026-12-05",
   "models": [
     {
       "provider": "deepseek",
@@ -1250,6 +1250,16 @@
       "provider": "openrouter",
       "name": "Z.ai: GLM Flash Latest (TEE)",
       "model_id": "~z-ai/glm-flash-latest:tee",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Qwen: Qwen4 35B A3B",
+      "model_id": "qwen/qwen4-35b-a3b",
       "context_window": 1048576,
       "input_cny_per_million": null,
       "output_cny_per_million": null,
