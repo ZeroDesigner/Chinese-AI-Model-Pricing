@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-06",
+  "last_checked": "2026-12-07",
   "models": [
     {
       "provider": "deepseek",
@@ -1261,6 +1261,16 @@
       "name": "Qwen: Qwen4 35B A3B",
       "model_id": "qwen/qwen4-35b-a3b",
       "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "model_id": "baidu/ernie-5.5-flash-preview",
+      "context_window": 1024000,
       "input_cny_per_million": null,
       "output_cny_per_million": null,
       "verified_at": null,
