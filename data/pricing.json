@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "models": [
     {
       "provider": "deepseek",
@@ -1321,6 +1321,36 @@
       "name": "Qwen: Qwen3.5-27B (TEE)",
       "model_id": "qwen/qwen3.5-27b:tee",
       "context_window": 262144,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Z.ai: GLM Latest (free)",
+      "model_id": "~z-ai/glm-latest:free",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "model_id": "z-ai/glm-5.3:free",
+      "context_window": 1048576,
       "input_cny_per_million": null,
       "output_cny_per_million": null,
       "verified_at": null,
