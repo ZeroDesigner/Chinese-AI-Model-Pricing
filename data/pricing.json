@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-16",
   "models": [
     {
       "provider": "deepseek",
