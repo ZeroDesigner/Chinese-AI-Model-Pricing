@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-18",
   "models": [
     {
       "provider": "deepseek",
@@ -1360,6 +1360,16 @@
       "provider": "openrouter",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
       "context_window": 1048576,
       "input_cny_per_million": null,
       "output_cny_per_million": null,
