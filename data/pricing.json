@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-18",
+  "last_checked": "2026-12-19",
   "models": [
     {
       "provider": "deepseek",
@@ -1370,6 +1370,26 @@
       "provider": "openrouter",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "model_id": "moonshotai/kimi-k3:tee",
+      "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "model_id": "~moonshotai/kimi-latest:tee",
       "context_window": 1048576,
       "input_cny_per_million": null,
       "output_cny_per_million": null,
