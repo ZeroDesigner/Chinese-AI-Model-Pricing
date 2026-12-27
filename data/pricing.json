@@ -2,7 +2,7 @@
   "schema_version": 1,
   "currency": "CNY",
   "unit": "million_tokens",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-27",
   "models": [
     {
       "provider": "deepseek",
@@ -1451,6 +1451,46 @@
       "name": "MoonshotAI: Kimi K3.2 Flash",
       "model_id": "moonshotai/kimi-k3.2-flash",
       "context_window": 1048576,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "model_id": "qwen/qwen3-coder-next:tee",
+      "context_window": 262144,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "model_id": "deepseek/deepseek-v3.2:tee",
+      "context_window": 163840,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "context_window": 262144,
+      "input_cny_per_million": null,
+      "output_cny_per_million": null,
+      "verified_at": null,
+      "source_url": "https://openrouter.ai/models"
+    },
+    {
+      "provider": "openrouter",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "context_window": 262144,
       "input_cny_per_million": null,
       "output_cny_per_million": null,
       "verified_at": null,
